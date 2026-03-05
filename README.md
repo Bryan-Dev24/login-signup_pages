@@ -1,13 +1,13 @@
 # Login / Signup Pages (React Native + Expo)
 
-Projeto de estudo com duas telas de autenticacao (`Entrar` e `Cadastrar`) usando **React Native**, **Expo** e **Expo Router**.
+Projeto de estudo com duas telas de autenticação (`Entrar` e `Cadastrar`) usando **React Native**, **Expo** e **Expo Router**.
 
 ## Sobre o projeto
 
 Este app demonstra:
 
-- Navegacao entre telas com `expo-router`
-- Formulario de login com validacao simples (campos obrigatorios)
+- Navegação entre telas com `expo-router`
+- Formulário de login com validação simples (campos obrigatórios)
 - Interface de cadastro com campos de nome, email e senha
 - Componentes reutilizaveis (`Button` e `Input`)
 - Layout responsivo com `KeyboardAvoidingView` e `ScrollView`
@@ -46,7 +46,7 @@ assets/
 - npm
 - Expo Go no celular (opcional) ou emulador Android/iOS
 
-### Instalacao
+### Instalação
 
 ```bash
 npm install
@@ -87,10 +87,10 @@ npm run web
 ## Melhorias sugeridas
 
 - Adicionar validacao de email/senha no cadastro
-- Integrar com backend/autenticacao real
+- Integrar com backend/autenticação real
 - Exibir mensagens de erro por campo
 - Adicionar testes de componentes e telas
 
-## Licenca
+## Licença
 
 Projeto para fins educacionais.
